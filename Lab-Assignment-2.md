@@ -42,4 +42,19 @@ Here we have taken a text file containing a set of paragraphs and provided this 
 
 The screenshots for our program are available below.
 
+### Code
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%202/Documentation/code.png]]
+
+###Once Executed the OUTPUT Folder is created
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%202/Documentation/Output%20Floder.png]]
+
+###Performing the Map and Reduce operations on the test file given as input we get the below Output
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%202/Documentation/Output%20Normal.png]]
+
+###I have also added another spark action called SORT so that the output values gets sorted accordingly
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%202/Documentation/Output%20Sort.png]]
+
+###Below is the use case diagram which explains the flow of the program
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%202/Documentation/New%205424.png]]
+
 
