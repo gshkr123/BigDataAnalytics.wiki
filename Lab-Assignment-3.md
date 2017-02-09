@@ -14,7 +14,7 @@ Below we can find the screeenshots of the input provided to the program and the 
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20prog.png]]
 
 ### Program Input 
-[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20input1.png]]
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20input2.png]]
 
 ### Program output
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20output.PNG]]
@@ -60,7 +60,9 @@ We have run a program to detect the keyframes and then provided the same to the 
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/Video%20Annotation%20Output.png]]
 
 ###Summary of the annotations:
-A woman with religious outfit has entered an indoor location of a church where a guy with a overcoat and another woman were present. The guy and the woman in the church have seen the lady coming in and were in a mood that the lady was in a fasionable religious attire. 
+I have taken a video clip from a cartoon series and given as an input. From the annotations obtained I have summarized the video annotation in the below mentioned lines.
+
+***"A woman with religious outfit has entered an indoor location of a church where a guy with a overcoat and another woman were present. The guy and the woman in the church have seen the lady coming in and were in a mood that the lady was in a fasionable religious attire".*** 
 
 
 
