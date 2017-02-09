@@ -19,6 +19,8 @@ Below we can find the screeenshots of the input provided to the program and the 
 ### Program output
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20output.PNG]]
 
+###Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets. 
+
 ## kMeans Clustering:
 k-means clustering is a method of vector quantization, originally from signal processing, that is popular for cluster analysis in data mining. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells.
 
@@ -32,6 +34,8 @@ Here in this problem we have taken a randon data set consisting of a set of valu
 
 ###Program Output Values
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/KMeans%20Output.PNG]]
+
+###Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API
 
 ##Video Annotation:
 The goal of this is to create annotations for every main frame that is generated from an input video using the Keyframe detection alogrithm. It is a 2 step process
