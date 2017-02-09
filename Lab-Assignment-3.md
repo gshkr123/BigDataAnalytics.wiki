@@ -10,6 +10,9 @@ Here in our case we have keenly observed the data and according to the need of t
 
 Below we can find the screeenshots of the input provided to the program and the output obtained.
 
+###Program Screenshot
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20prog.png]]
+
 ### Program Input 
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20input1.png]]
 
@@ -21,11 +24,14 @@ k-means clustering is a method of vector quantization, originally from signal pr
 
 Here in this problem we have taken a randon data set consisting of a set of values and provided the same as an input to the program. Below are the screenshots of the input provided and the training error calculated for the values.
 
+###Program
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/kMeans%20Program.png]]
+
 ###Program Input Values
-[[]]
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/KMeans%20Input1.png]]
 
 ###Program Output Values
-[[]]
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/KMeans%20Output.PNG]]
 
 ##Video Annotation:
 The goal of this is to create annotations for every main frame that is generated from an input video using the Keyframe detection alogrithm. It is a 2 step process
@@ -33,6 +39,9 @@ The goal of this is to create annotations for every main frame that is generated
 ###Input Video--->Key Frame Detection(Key frames generated)---->KeyFrames given as Input to Clarifai APi ---> Annotations Generated.
 
 We have run a program to detect the keyframes and then provided the same to the clarifai api to produce the annotations.Below are the screenshots of the input and output.
+
+###Program
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/Vid%20Anno%20Prgm.png]]
 
 ###Video Sample Input
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/Video%20Annotation%20Input.png]]
