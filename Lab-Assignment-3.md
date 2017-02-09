@@ -1,5 +1,3 @@
-# Lab Assignment 3
-
 ## Name: Sri Harsha Kumar Raja Golla
 ## Class ID: 10
 
@@ -8,12 +6,12 @@
 ## Linear Regression: 
 Linear regression is an approach for modeling the relationship between a scalar dependent variable y and one or more explanatory variables (or independent variables) denoted X.
 
-Here in our case we have keenly observed the data and according to the need of the situation we chose 2 important paramenters namely "Location" and "Activity" such that we can run a linear regression on this data to find out the importance and relation between these parameters that could help us in acheiving our goals. We have taken a data set consisting of various random values associated with the location and activities of the Chimpanzees. Here we have partitioned the data into training(95%) and testing(5%) data sets. Our goal is to find a model with the least training error which states that the model is near to accurate.
+Here in our case we have keenly observed the data and according to the need of the situation we chose 2 important paramenters namely **"Location"** and **"Activity"** such that we can run a linear regression on this data to find out the importance and relation between these parameters that could help us in acheiving our goals. We have taken a data set consisting of various random values associated with the location and activities of the Chimpanzees. Here we have partitioned the data into training(95%) and testing(5%) data sets. Our goal is to find a model with the least training error which states that the model is near to accurate.
 
 Below we can find the screeenshots of the input provided to the program and the output obtained.
 
 ### Program Input 
-[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20input.png]]
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20input1.png]]
 
 ### Program output
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/LinReg%20output.PNG]]
@@ -47,5 +45,10 @@ We have run a program to detect the keyframes and then provided the same to the 
 
 ###Annotations created for all the mainframes
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%203/Documentation/Video%20Annotation%20Output.png]]
+
+###Summary of the annotations:
+A woman with religious outfit has entered an indoor location of a church where a guy with a overcoat and another woman were present. The guy and the woman in the church have seen the lady coming in and were in a mood that the lady was in a fasionable religious attire. 
+
+
 
 
