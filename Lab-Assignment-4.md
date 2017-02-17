@@ -17,19 +17,22 @@ Below are the screenshots of all the stages of the program
 ### 1)Image Classification Program
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%204/Documentation/Img%20Cls%20Prgm.png]]
 
-### 2)Key Descriptors
+### 2)Dataset
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%204/Documentation/Dataset.png]]
+
+### 3)Key Descriptors
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%204/Documentation/key%20descr.png]]
 
-### 3)Histogram's Created
+### 4)Histogram's Created
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%204/Documentation/histogram.png]]
 
-### 4)Confusion Matrices creation
+### 5)Confusion Matrices creation
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%204/Documentation/confu%20matrix.png]]
 
-### 5)Predicting the images
+### 6)Predicting the images
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%204/Documentation/prediction.png]]
 
-### 6)Accuracy obtained for the model
+### 7)Accuracy obtained for the model
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%204/Documentation/Accuracy.png]]
 
 As we have choosen a small dataset consisting of different images in the training and testing sets we have successfully obtained the above results.
