@@ -4,7 +4,7 @@
 ### Q) Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained.
 
 ## Image Classification:
-KIt is the process of classifying the images defined in a dataset into thier own categories is called Image Classification. Here we considered a dataset consisting of images from 10 different categories. Considering the system specifications I took 70% images in the training dataset and 30% other different images in the test dataset.
+It is the process of classifying the images defined in a dataset into thier own categories is called Image Classification. Here we considered a dataset consisting of images from 10 different categories. Considering the system specifications I took 70% images in the training dataset and 30% other different images in the test dataset.
 
 The image classification goes in the below way
 
