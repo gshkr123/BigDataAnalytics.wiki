@@ -8,7 +8,7 @@ KIt is the process of classifying the images defined in a dataset into thier own
 
 The image classification goes in the below way
 
-### Image-->Split Into Various Parts -->Generate Key Distributors -->Creating Histograms -->Creating the Confusion Matrix to for images-->Finding the Accuracy of the whole model.
+### Image-->Split Into Various Parts -->Generate Key Distributors -->Creating Histograms -->Creating the Confusion Matrix for images-->Finding the Accuracy of the whole model.
 
 As we have considered a less amount of pictures we have obtained an **ACCURACY of 0.32653061224489793** 
 
