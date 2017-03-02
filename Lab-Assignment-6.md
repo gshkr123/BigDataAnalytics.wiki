@@ -15,7 +15,7 @@ I have run the Object detection program and below are the screenshots of the sam
 
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Object%20Detection5.png]]
 
-* ### A Partial image is given for detection 
+*### A Partial image is given for detection 
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Object%20Detection6.png]]
 
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Object%20Detection7.png]]
@@ -36,13 +36,13 @@ Below are the screenshots for the Feature extraction program
 
 Now as mentioned earlier we have run the decision tree algorithms i.e random forest and the Decision tree and below are the screenshots for the same.
 
-* Using Decision Tree Algorithm
+* ### Using Decision Tree Algorithm
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/DTImgClas.png]]
 
 Accuracy and Confusion matrix for only one class Lion is predicted.
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Accuracy%26conf.png]]
 
-* Using Random Forest Algorithm
+* ### Using Random Forest Algorithm
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/RFImgClas.png]]
 
 Accuracy and Confusion matrix for only one class Lion is predicted.
