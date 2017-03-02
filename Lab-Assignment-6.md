@@ -40,13 +40,13 @@ Now as mentioned earlier we have run the decision tree algorithms i.e random for
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/DTImgClas.png]]
 
 Accuracy and Confusion matrix for only one class Lion is predicted.
-[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Accuracy%26conf.png]]
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/DTAccuracy%26conf.png]]
 
 * ### Using Random Forest Algorithm
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/RFImgClas.png]]
 
 Accuracy and Confusion matrix for only one class Lion is predicted.
-[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/RFAccuracy%26conf.png]]
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/RFAccuracy%26conf1.png]]
 
 ### 2)Write an Android application  
 ### a)Image classification (fuzzy) and object detection through the Spark API   
