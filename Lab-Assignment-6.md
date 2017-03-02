@@ -47,3 +47,21 @@ Accuracy and Confusion matrix for only one class Lion is predicted.
 
 Accuracy and Confusion matrix for only one class Lion is predicted.
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/RFAccuracy%26conf.png]]
+
+### 2)Write an Android application  
+### a)Image classification (fuzzy) and object detection through the Spark API   
+### b)Image classification/object detection using Clarifei API https://www.clarifai.com/api Refer to Tutorial 6 for fuzzy image classification/object detection
+
+I have used the Spark API with annotations and created an Android API which detects the object and gives out the annotations of that particular object as well.
+
+Below are the screenshots of the same.
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Screenshot_20170301-195935.png]]
+
+Now as per the given question we have to implement the same object detection using Clarifai API. I have created another Android App for this. Here we can select our own image from the gallery and pass the same to the Clarifai using the API calls and we can in return get the result. Below are the screenshots for the Clarifai API
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Clarifai3.png]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Clarifai1.png]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%206/Documentation/Clariofai2.png]]
