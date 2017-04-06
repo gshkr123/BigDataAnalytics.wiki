@@ -46,13 +46,15 @@ I have taken the image dataset related to our project which consists of tiger, z
 2) Prediction of Zebra
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/zebra.PNG]]
 
+ [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/zebra1.PNG]]
+
 3) Prediction Accuracy score of Zebra
-[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/zebra_score.PNG]]
+ [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/zebra_score.PNG]]
 
 4) Prediction of Rabbit
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/rabbit.PNG]]
 
-[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/rabbit1.PNG]]
+ [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/rabbit1.PNG]]
 
 5) Prediction Accuracy score of Rabbit
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/rabbit_score.PNG]]
@@ -60,7 +62,7 @@ I have taken the image dataset related to our project which consists of tiger, z
 6) Prediction of Tiger
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/tiger.PNG]]
 
-[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/tiger1.PNG]]
+ [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/tiger1.PNG]]
 
 7) Prediction of Accuracy score of Tiger
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/tiger_score.PNG]]
