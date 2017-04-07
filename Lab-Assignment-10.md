@@ -67,4 +67,26 @@ I have taken the image dataset related to our project which consists of tiger, z
 7) Prediction of Accuracy score of Tiger
 [[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/tiger_score.PNG]]
 
+I have implemented the Google conversation API on this project and below are the screenshots of the same.
+
+1) Entity Creation
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/Entities.JPG]]
+
+2) Adding the heroku deployed link in the webhook
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/webhook.JPG]]
+
+3) Now producing the image results in the Web UI using the Google conversation web simulator
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/rabbit_w.JPG]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/rabbit_op.JPG]]
+
+4) For Tiger Images
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/tiger_w.JPG]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/tiger_op.png]]
+
+5) For Zebra Images
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/zebra_w.JPG]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2010/Documentation/zebra_op.png]]
 
