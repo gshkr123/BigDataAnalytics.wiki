@@ -34,4 +34,30 @@ Below are the screenshots of the program
 ### b.Develop Q & A that is related to your project.
 
 This section deals with the interaction of human and the program using the Google Conversation API. This can be achieved by uploading the image classification tensorflow project to heroku and linking it with the web based UI. This way when we ask for a certain class of images the image is then queried in the tensorflow application and then the corresponding images are displayed in the Web UI.
- 
+
+At first we have created a local host and then connected this app with the frontend. Below are the screenshots of the same
+
+1) npm start
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/npm.png]]
+
+2)Heroku deployment
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/Heroku_deploy.png]]
+
+3) Intents created in api.ai for our model
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/intents.png]]
+
+4) Showing cars
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/bikes.png]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/image.png]]
+
+5) Showing Bikes
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/bikes.png]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/image1.png]]
+
+6) Showing Cycles
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/cycles.png]]
+
+[[https://github.com/gshkr123/BigDataAnalytics/blob/master/Lab%20Assignment%2011/Documentation/image2.png]]
+
